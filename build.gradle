@@ -51,6 +51,14 @@ dependencies {
         testImplementation "org.junit.vintage:junit-vintage-engine:${junit_vintage_engine_version}"
         implementation "ch.qos.logback:logback-classic:${logback_classic_version}"
         testImplementation "org.assertj:assertj-core:${assertj_core_version}"
+
+        //junit 5
+        testImplementation "net.serenity-bdd:serenity-junit5:${serenity_version}"
+
+        //restassured 2 libraries
+        implementation "net.serenity-bdd:serenity-rest-assured:${serenity_version}"
+        implementation "net.serenity-bdd:serenity-screenplay-rest:${serenity_version}"
+
     }
 }
 
